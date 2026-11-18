@@ -1,0 +1,69 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Credenciales locales del backend PHP (producción Hostinger)
+backend_php/config_local.php
+
+# Mapa de símbolos de compilaciones ofuscadas
+/debug-info/
+
+# Dependencias de Node.js (respaldo)
+node_modules/
+
+# Notas personales de estudio y guías locales (no subir a repo público)
+GEMINI.md
+NOTAS_ENTREVISTA.md
+ENTREVISTA_PREGUNTAS_REALES.md
+entrevista_tecnica_prueba.md
+PREPARACION_ENTREVISTA.md
+NOTAS_DESPLIEGUE_PORTAFOLIO.md
+RESUMEN_TECNICO_PROYECTO.md
+ESTRUCTURA_PROYECTO.md
+ESTRUCTURA_TABLAS.md
+backend_php/README.md
+
+
+

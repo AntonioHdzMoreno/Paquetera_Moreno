@@ -1,0 +1,5 @@
+{
+  "AMBIENTE": "PROD",
+  "URL_BASE_API": "https://antoniohdzmoreno.com/paqueteria_moreno/backend_php/api",
+  "NOMBRE_APP": "Paquetería Moreno"
+}

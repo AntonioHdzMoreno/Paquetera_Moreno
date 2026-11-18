@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1046706870396",
+    "project_id": "paqueteria-moreno",
+    "storage_bucket": "paqueteria-moreno.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046706870396:android:1c210d67732521dd6291f9",
+        "android_client_info": {
+          "package_name": "com.paqueteriamoreno.paqueteria_moreno"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiCjf9pS3wD13IHIAEUQzhcQu4ea7QeL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
