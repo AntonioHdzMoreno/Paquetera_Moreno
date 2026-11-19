@@ -1,0 +1,16 @@
+# Enrutamiento de la API de Paquetería Moreno en Apache / LiteSpeed (Hostinger y Laragon)
+RewriteEngine On
+
+# Permite que PHP reciba el encabezado Authorization: Bearer <token> en hosting compartido
+RewriteCond %{HTTP:Authorization} ^(.*)
+RewriteRule .* - [e=HTTP_AUTHORIZATION:%1]
+
+# Bloquea acceso directo por navegador a archivos internos de configuración o utilidades
+<FilesMatch "^(config|config_local|config_local\.ejemplo|conexion|jwt|utilidades)\.php$">
+    Require all denied
+</FilesMatch>
+
+# Envía todas las rutas que no sean archivos o carpetas reales hacia index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
